@@ -1,5 +1,6 @@
 # Welcome to the LoveisBlind2019 wiki!
 ## 课程类别 - 荔行科创计划
+![g i t g i t](https://github.githubassets.com/images/spinners/fork.gif)
 
 ### 课题简介
 《Love is Blind》是为每一个拥有独特需求的视障儿童放弃传统用眼睛感受趣味和美丽的方法，在有趣的触觉上体验不一样的英语学习体验为目的。在一种适合于孩子的规格内，使用2D图画3D数字化建模转变成带有触摸感的3D模型和语音交互系统。
